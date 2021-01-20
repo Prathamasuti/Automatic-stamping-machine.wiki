@@ -218,6 +218,8 @@ cost of manufacturing with regards to both cost and labor, and
 which accordingly is then susceptible of low prices of sale to
 the public, so thereby making such stamping machine are
 very economically to available to the public.
+
+
 CONCLUSION:
 An automatic stamping machine working on mechanical
 structure of Geneva Mechanism and Simple Crank
